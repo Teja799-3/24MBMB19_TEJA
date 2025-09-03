@@ -1,0 +1,71 @@
+customer_id,customer_name,city,hotel_id,hotel_name,booking_id,location,booking_date,stay_duration,amount_spent,status,rating
+C005,Ajay,Chennai,H003,The Oberoi,B100,Delhi,2025-01-18,7,13674,booked,3
+C003,Vikram,Delhi,H001,Taj Deccan,B101,Hyderabad,2025-01-30,4,4377,cancelled,4
+C008,Sunita,Delhi,H006,Trident,B102,Mumbai,2025-02-20,3,24575,booked,3
+C001,Rahul,Hyderabad,H003,The Oberoi,B103,Delhi,2025-01-23,5,4677,booked,1
+C006,Kavya,Pune,H005,Hyatt Regency,B104,Pune,2025-01-12,1,12685,cancelled,4
+C007,Prakash,Mumbai,H004,Leela Palace,B105,Chennai,2025-02-27,3,21886,cancelled,2
+C009,Arjun,Hyderabad,H001,Taj Deccan,B106,Hyderabad,2025-02-12,4,17232,booked,5
+C003,Vikram,Delhi,H001,Taj Deccan,B107,Hyderabad,2025-01-10,7,4875,booked,5
+C004,Meena,Hyderabad,H005,Hyatt Regency,B108,Pune,2025-03-01,1,23361,booked,1
+C010,Neha,Bangalore,H005,Hyatt Regency,B109,Pune,2025-02-26,3,23883,booked,1
+C009,Arjun,Hyderabad,H005,Hyatt Regency,B110,Pune,2025-01-12,4,9898,cancelled,4
+C005,Ajay,Chennai,H001,Taj Deccan,B111,Hyderabad,2025-02-10,2,17591,cancelled,3
+C001,Rahul,Hyderabad,H001,Taj Deccan,B112,Hyderabad,2025-02-23,6,12554,cancelled,5
+C008,Sunita,Delhi,H003,The Oberoi,B113,Delhi,2025-01-25,2,11270,cancelled,3
+C003,Vikram,Delhi,H003,The Oberoi,B114,Delhi,2025-01-19,2,5258,booked,1
+C010,Neha,Bangalore,H005,Hyatt Regency,B115,Pune,2025-02-10,6,20504,cancelled,4
+C009,Arjun,Hyderabad,H001,Taj Deccan,B116,Hyderabad,2025-02-05,4,17087,cancelled,1
+C009,Arjun,Hyderabad,H005,Hyatt Regency,B117,Pune,2025-01-17,1,18808,booked,4
+C006,Kavya,Pune,H002,ITC Gardenia,B118,Bangalore,2025-01-14,1,14910,booked,5
+C002,Anita,Bangalore,H005,Hyatt Regency,B119,Pune,2025-02-20,7,7328,cancelled,3
+C005,Ajay,Chennai,H003,The Oberoi,B120,Delhi,2025-01-08,4,15252,cancelled,4
+C009,Arjun,Hyderabad,H004,Leela Palace,B121,Chennai,2025-02-16,1,12698,booked,1
+C003,Vikram,Delhi,H004,Leela Palace,B122,Chennai,2025-02-15,1,19226,cancelled,1
+C004,Meena,Hyderabad,H006,Trident,B123,Mumbai,2025-02-22,5,4226,booked,3
+C009,Arjun,Hyderabad,H005,Hyatt Regency,B124,Pune,2025-02-11,4,11301,booked,3
+C009,Arjun,Hyderabad,H005,Hyatt Regency,B125,Pune,2025-01-10,4,24362,booked,3
+C007,Prakash,Mumbai,H001,Taj Deccan,B126,Hyderabad,2025-02-11,5,22585,cancelled,2
+C003,Vikram,Delhi,H002,ITC Gardenia,B127,Bangalore,2025-01-27,7,7628,booked,5
+C007,Prakash,Mumbai,H006,Trident,B128,Mumbai,2025-01-19,3,22650,cancelled,4
+C008,Sunita,Delhi,H003,The Oberoi,B129,Delhi,2025-02-10,7,5203,cancelled,5
+C002,Anita,Bangalore,H001,Taj Deccan,B130,Hyderabad,2025-01-14,7,7921,booked,1
+C003,Vikram,Delhi,H002,ITC Gardenia,B131,Bangalore,2025-01-17,7,19821,cancelled,1
+C001,Rahul,Hyderabad,H002,ITC Gardenia,B132,Bangalore,2025-02-10,5,8973,cancelled,5
+C006,Kavya,Pune,H002,ITC Gardenia,B133,Bangalore,2025-01-11,6,12558,booked,3
+C001,Rahul,Hyderabad,H002,ITC Gardenia,B134,Bangalore,2025-01-20,1,8441,booked,2
+C007,Prakash,Mumbai,H002,ITC Gardenia,B135,Bangalore,2025-02-21,2,20360,booked,4
+C007,Prakash,Mumbai,H003,The Oberoi,B136,Delhi,2025-02-14,2,11694,booked,4
+C005,Ajay,Chennai,H004,Leela Palace,B137,Chennai,2025-02-13,3,8636,cancelled,5
+C006,Kavya,Pune,H001,Taj Deccan,B138,Hyderabad,2025-01-27,3,5740,cancelled,2
+C007,Prakash,Mumbai,H001,Taj Deccan,B139,Hyderabad,2025-01-03,4,15371,cancelled,1
+C004,Meena,Hyderabad,H006,Trident,B140,Mumbai,2025-02-03,2,9087,cancelled,2
+C007,Prakash,Mumbai,H004,Leela Palace,B141,Chennai,2025-02-06,3,15624,cancelled,5
+C001,Rahul,Hyderabad,H002,ITC Gardenia,B142,Bangalore,2025-03-02,3,12753,booked,1
+C002,Anita,Bangalore,H002,ITC Gardenia,B143,Bangalore,2025-01-06,6,8982,cancelled,3
+C001,Rahul,Hyderabad,H006,Trident,B144,Mumbai,2025-02-07,4,13963,cancelled,3
+C010,Neha,Bangalore,H002,ITC Gardenia,B145,Bangalore,2025-02-23,4,9656,cancelled,1
+C006,Kavya,Pune,H002,ITC Gardenia,B146,Bangalore,2025-01-02,5,23731,booked,1
+C006,Kavya,Pune,H004,Leela Palace,B147,Chennai,2025-02-25,7,17448,cancelled,3
+C006,Kavya,Pune,H004,Leela Palace,B148,Chennai,2025-01-07,5,24641,booked,5
+C007,Prakash,Mumbai,H005,Hyatt Regency,B149,Pune,2025-02-03,6,22825,cancelled,2
+C001,Rahul,Hyderabad,H003,The Oberoi,B150,Delhi,2025-01-11,7,15145,booked,5
+C006,Kavya,Pune,H003,The Oberoi,B151,Delhi,2025-03-02,5,19949,booked,2
+C010,Neha,Bangalore,H001,Taj Deccan,B152,Hyderabad,2025-02-28,5,22051,cancelled,3
+C009,Arjun,Hyderabad,H005,Hyatt Regency,B153,Pune,2025-01-30,3,6532,booked,2
+C006,Kavya,Pune,H006,Trident,B154,Mumbai,2025-02-09,3,11188,cancelled,3
+C009,Arjun,Hyderabad,H001,Taj Deccan,B155,Hyderabad,2025-01-01,4,9891,cancelled,5
+C004,Meena,Hyderabad,H003,The Oberoi,B156,Delhi,2025-01-14,2,15593,booked,2
+C003,Vikram,Delhi,H002,ITC Gardenia,B157,Bangalore,2025-02-14,3,8509,booked,1
+C001,Rahul,Hyderabad,H004,Leela Palace,B158,Chennai,2025-02-07,4,6775,booked,5
+C009,Arjun,Hyderabad,H006,Trident,B159,Mumbai,2025-01-16,5,9756,cancelled,3
+C005,Ajay,Chennai,H005,Hyatt Regency,B160,Pune,2025-02-17,6,15314,booked,5
+C008,Sunita,Delhi,H001,Taj Deccan,B161,Hyderabad,2025-02-04,3,5715,booked,5
+C008,Sunita,Delhi,H005,Hyatt Regency,B162,Pune,2025-02-20,5,16357,cancelled,4
+C010,Neha,Bangalore,H004,Leela Palace,B163,Chennai,2025-03-02,1,14941,cancelled,4
+C006,Kavya,Pune,H003,The Oberoi,B164,Delhi,2025-01-06,3,10851,cancelled,3
+C005,Ajay,Chennai,H001,Taj Deccan,B165,Hyderabad,2025-01-26,7,15630,cancelled,2
+C006,Kavya,Pune,H005,Hyatt Regency,B166,Pune,2025-02-16,5,4575,cancelled,4
+C006,Kavya,Pune,H005,Hyatt Regency,B167,Pune,2025-02-21,6,19359,booked,5
+C001,Rahul,Hyderabad,H002,ITC Gardenia,B168,Bangalore,2025-02-02,2,6089,cancelled,1
+C005,Ajay,Chennai,H002,ITC Gardenia,B169,Bangalore,2025-02-04,4,15886,cancelled,2
